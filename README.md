@@ -67,6 +67,7 @@ psia/
 
 - Windows 10 or Windows 11.
 - Python 3.9 or newer.
+- Importent :- Tavily API In `https://app.tavily.com`
 - Ollama installed and available in PATH.
 - Recommended: `winget` or Chocolatey for app installation automation.
 
@@ -76,7 +77,7 @@ Install dependencies manually if needed:
 python -m pip install -r requirements.txt
 ```
 
-## Run
+## Run (Must Want to replace with Tavily API To This Agent Work Perfecly In the API Section Of The Settings)
 
 Use:
 
@@ -129,4 +130,8 @@ P.S.I.A. (Personal Super Intelligent Agent) is a Windows-native AI automation co
 ## Credits
 
 Created by **Vishwa**.
+
+## Future Plan
+
+Coming Soon The "Version 2"
 
