@@ -1,0 +1,16 @@
+2026-05-24 11:53:01,891 - INFO - Ollama service is already active on port 11434.
+INFO:     Started server process [19244]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:56651 - "GET /health HTTP/1.1" 200 OK
+INFO:     ('127.0.0.1', 56654) - "WebSocket /ws" [accepted]
+2026-05-24 11:53:03,438 - INFO - WebSocket connection established with client.
+INFO:     connection open
+INFO:     ('127.0.0.1', 59567) - "WebSocket /ws" [accepted]
+2026-05-24 11:53:07,081 - INFO - WebSocket connection established with client.
+INFO:     connection open
+2026-05-24 11:53:43,462 - INFO - Received WebSocket event: {'type': 'update_settings', 'model_name': 'glm-4.7:cloud', 'auto_delete': True, 'api_keys': {'tavily': '', 'openai': '', 'custom_bearer': ''}}
+2026-05-24 11:53:46,918 - INFO - WebSocket disconnected.
+INFO:     connection closed
+^C

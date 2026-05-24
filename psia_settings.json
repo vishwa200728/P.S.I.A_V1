@@ -1,0 +1,13 @@
+{
+  "model_name": "glm-4.7:cloud",
+  "theme_mode": "Dark Theme",
+  "safety_first": false,
+  "auto_delete": true,
+  "api_keys": {
+    "tavily": "",
+    "openai": "",
+    "custom_bearer": ""
+  },
+  "custom_api_url": "https://api.openai.com/v1/models",
+  "api_test_target": "Backend Health"
+}

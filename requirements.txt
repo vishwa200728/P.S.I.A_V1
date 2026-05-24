@@ -1,0 +1,9 @@
+fastapi>=0.100.0
+uvicorn>=0.20.0
+customtkinter>=5.2.0
+websockets>=11.0
+pyautogui>=0.9.54
+pillow>=10.0.0
+opencv-python>=4.8.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
